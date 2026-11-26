@@ -35,23 +35,22 @@ function playGame() {
       console.log("You lose! " + computerChoice + " beats " + humanChoice);
     }
   }
+
+  playRound(getHumanChoice(), getComputerChoice());
+  playRound(getHumanChoice(), getComputerChoice());
+  playRound(getHumanChoice(), getComputerChoice());
+  playRound(getHumanChoice(), getComputerChoice());
+  playRound(getHumanChoice(), getComputerChoice());
+
+  console.log(
+    "Final Score - You: " + humanScore + " | Computer: " + computerScore,
+  );
+  if (humanScore > computerScore) {
+    console.log("Congratulations! You won the game!");
+  } else if (computerScore > humanScore) {
+    console.log("Game over! The computer won the game!");
+  } else {
+    console.log("It's a tie game!");
+  }
 }
-
-playRound(getHumanChoice(), getComputerChoice());
-playRound(getHumanChoice(), getComputerChoice());
-playRound(getHumanChoice(), getComputerChoice());
-playRound(getHumanChoice(), getComputerChoice());
-playRound(getHumanChoice(), getComputerChoice());
-
-console.log(
-  "Final Score - You: " + humanScore + " | Computer: " + computerScore,
-);
-if (humanScore > computerScore) {
-  console.log("Congratulations! You won the game!");
-} else if (computerScore > humanScore) {
-  console.log("Game over! The computer won the game!");
-} else {
-  console.log("It's a tie game!");
-}
-
 playGame();
